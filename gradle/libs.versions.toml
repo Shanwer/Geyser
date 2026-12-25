@@ -25,7 +25,7 @@ bouncycastle-pkix = "1.85"
 bouncycastle-prov = "1.85.2"
 mcauthlib = "e5b0bcc"
 minecraftauth = "5.0.0"
-mcprotocollib = "26.3-4"
+mcprotocollib = "26.4.1-20261217.182706-1"
 adventure = "5.2.0"
 junit = "6.0.0"
 checkerframework = "3.19.0"
@@ -35,22 +35,23 @@ jline = "3.21.0"
 terminalconsoleappender = "1.2.0"
 folia = "1.21.11-R0.1-SNAPSHOT"
 viaversion = "5.9.2-SNAPSHOT"
-adapters = "1.17-SNAPSHOT"
+adapters = "1.19-SNAPSHOT"
 cloud = "2.1.0"
 cloud-minecraft = "2.0.1"
-cloud-minecraft-modded = "2.1.0"
+# cloud-minecraft-modded = "2.1.1-SNAPSHOT"
+mini-cloud-minecraft-modded = "1.0.5-SNAPSHOT"
 commodore = "2.2"
 bungeecord = "1.21-R0.4-20250913.044521-9"
 bungeecord-api = "26.1-R0.1-SNAPSHOT"
 velocity = "3.5.0-SNAPSHOT"
 viaproxy = "3.5.0"
-fabric-loader = "0.19.5"
-fabric-api = "0.160.6+26.3"
+fabric-loader = "0.20.1"
+fabric-api = "0.169.5+26.4.1"
 fabric-permissions-api = "0.7.0"
-neoforge-minecraft = "26.3.0.1-beta"
+neoforge-minecraft = "26.4.1.0-beta"
 mixin = "0.8.5"
 mixinextras = "0.5.3"
-minecraft = "26.3"
+minecraft = "26.4.1"
 mockito = "5.+"
 
 # plugin versions
@@ -65,7 +66,7 @@ blossom = "2.2.0"
 runtask = "3.0.2"
 
 # run tasks versions
-runpaperversion = "26.3"
+runpaperversion = "26.4.1"
 runvelocityversion = "3.5.0-SNAPSHOT"
 
 [libraries]
@@ -122,8 +123,10 @@ cloud-core = { group = "org.incendo", name = "cloud-core", version.ref = "cloud"
 cloud-paper = { group = "org.incendo", name = "cloud-paper", version.ref = "cloud-minecraft" }
 cloud-velocity = { group = "org.incendo", name = "cloud-velocity", version.ref = "cloud-minecraft" }
 cloud-bungee = { group = "org.incendo", name = "cloud-bungee", version.ref = "cloud-minecraft" }
-cloud-fabric = { group = "org.incendo", name = "cloud-fabric", version.ref = "cloud-minecraft-modded" }
-cloud-neoforge = { group = "org.incendo", name = "cloud-neoforge", version.ref = "cloud-minecraft-modded" }
+# cloud-fabric = { group = "org.incendo", name = "cloud-fabric", version.ref = "cloud-minecraft-modded" }
+# cloud-neoforge = { group = "org.incendo", name = "cloud-neoforge", version.ref = "cloud-minecraft-modded" }
+mini-cloud-fabric = { group = "org.geysermc.minicloudmodded", name = "fabric", version.ref = "mini-cloud-minecraft-modded" }
+mini-cloud-neoforge = { group = "org.geysermc.minicloudmodded", name = "neoforge", version.ref = "mini-cloud-minecraft-modded" }
 
 folia-api = { group = "dev.folia", name = "folia-api", version.ref = "folia" }
 
